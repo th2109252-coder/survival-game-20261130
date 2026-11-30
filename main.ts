@@ -1,3 +1,17 @@
+// Emberfall — Survive the Wilds (make.fun "best survival game").
+//
+// The game itself lives in game/ (plain static files, no libraries, no
+// network requests): a top-down 2D canvas survival game with a day/night
+// cycle, health and hunger, an inventory of wood / stone / food, gathering
+// and building (a campfire, then a shelter), and wolves that hunt at night.
+// Win by building a shelter and living to the dawn of Day 4.
+//
+// This entrypoint is the kit's harness: it copies game/ and screenshots/
+// beside this file into the output directory and writes dossier.json, the
+// summary the judge reads. Run it locally with:
+//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Serve the game locally with `node serve.ts`, then open http://localhost:8080.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
